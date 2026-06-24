@@ -1,0 +1,6 @@
+{
+  "name": "Smart Marine Safety & Navigation System using AI",
+  "description": "An enterprise-level maritime safety and navigation platform for Merchant Navy officers, captains, and shipping companies, featuring AI route planning, real-time weather analytics, interactive marine maps, crew vitals tracking, and direct SOS emergency systems.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
